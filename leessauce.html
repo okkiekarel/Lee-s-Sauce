@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lee's Sauce - Handcrafted Heat</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #111;
+      color: #fff;
+      text-align: center;
+    }
+    header {
+      background: #222;
+      padding: 2rem;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin: 0;
+      color: #ff4c4c;
+    }
+    header p {
+      font-size: 1.2rem;
+      margin-top: 0.5rem;
+      color: #ddd;
+    }
+    .sauces {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 2rem 1rem;
+      gap: 2rem;
+    }
+    .sauce-card {
+      background: #1a1a1a;
+      border-radius: 15px;
+      padding: 1rem;
+      width: 300px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.6);
+      transition: transform 0.3s;
+    }
+    .sauce-card:hover {
+      transform: scale(1.05);
+    }
+    .sauce-card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    .sauce-card h2 {
+      margin: 1rem 0 0.5rem;
+      color: #ffcc00;
+    }
+    .sauce-card p {
+      font-size: 1rem;
+      color: #ccc;
+    }
+    /* Contact Form */
+    .contact {
+      background: #222;
+      padding: 2rem 1rem;
+      margin-top: 2rem;
+    }
+    .contact h2 {
+      color: #ff4c4c;
+      margin-bottom: 1rem;
+    }
+    form {
+      max-width: 500px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    input, select, textarea, button {
+      padding: 0.8rem;
+      border-radius: 8px;
+      border: none;
+      font-size: 1rem;
+    }
+    input, select, textarea {
+      width: 100%;
+    }
+    button {
+      background: #ff4c4c;
+      color: #fff;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    button:hover {
+      background: #e63e3e;
+    }
+    footer {
+      background: #111;
+      padding: 1rem;
+      margin-top: 2rem;
+      font-size: 0.9rem;
+      color: #aaa;
+    }
+    footer a {
+      color: #ff4c4c;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Lee's Sauce</h1>
+    <p>🔥 Handcrafted Heat Since 2017 🔥</p>
+  </header>
+
+  <section class="sauces">
+    <div class="sauce-card">
+      <img src="Mr. Mild - recrop.png" alt="Mr. Mild Sauce">
+      <h2>Mr. Mild</h2>
+      <p>A smooth and flavorful sauce with a gentle kick. Perfect for everyday meals.</p>
+    </div>
+    <div class="sauce-card">
+      <img src="Horny Habanero recrop.png" alt="Horny Habanero Sauce">
+      <h2>Horny Habanero</h2>
+      <p>Hot and fiery with the bold flavor of habaneros. Not for the faint of heart!</p>
+    </div>
+    <div class="sauce-card">
+      <img src="Holy Jalapeño - recrop (1).png" alt="Holy Jalapeño Sauce">
+      <h2>Holy Jalapeño</h2>
+      <p>A heavenly balance of heat and flavor from fresh jalapeños.</p>
+    </div>
+  </section>
+
+  <section class="contact">
+    <h2>Order / Contact Us</h2>
+    <form action="https://formspree.io/f/your-form-id" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <select name="sauce" required>
+        <option value="">Select Sauce</option>
+        <option value="Mr. Mild">Mr. Mild</option>
+        <option value="Horny Habanero">Horny Habanero</option>
+        <option value="Holy Jalapeño">Holy Jalapeño</option>
+      </select>
+      <input type="number" name="quantity" placeholder="Quantity" min="1" required>
+      <textarea name="message" rows="4" placeholder="Any additional message..."></textarea>
+      <button type="submit">Send Order</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>Produced in South Africa by Lee's Sauce (Pty) Ltd | <a href="http://www.leessauce.co.za">www.leessauce.co.za</a></p>
+  </footer>
+
+</body>
+</html>
